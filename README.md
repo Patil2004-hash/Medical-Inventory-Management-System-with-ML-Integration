@@ -157,7 +157,5 @@ npm run dev
 - **Vaibhav Maurya** (Enrollment: F233292)
 - **Rahul Kumar** (Enrollment: F233235)
 
-**Under the Guidance of:**  
-Dr. Shamsul Haque  
 *Department of Computer Science & Information Technology*  
 *Chhatrapati Shivaji Maharaj University (CSMU), Panvel, Navi Mumbai*
